@@ -22,3 +22,51 @@ You can find the full course at:
 
 https://codewithmosh.com
 
+## Development
+
+### Prerequisites
+
+- Node.js 18.x or 20.x
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production (includes type checking)
+- `npm run preview` - Preview production build
+- `npm run test` - Run tests in watch mode
+- `npm run test:ui` - Run tests with UI
+- `npm run test:coverage` - Run tests with coverage report
+- `npm run lint` - Lint TypeScript and TSX files
+- `npm run lint:fix` - Lint and auto-fix issues
+- `npm run typecheck` - Run TypeScript type checking
+
+### Testing
+
+This project uses [Vitest](https://vitest.dev/) for unit testing and [React Testing Library](https://testing-library.com/react) for component testing.
+
+Run tests:
+```bash
+npm run test
+```
+
+Run tests with UI:
+```bash
+npm run test:ui
+```
+
+### CI/CD
+
+GitHub Actions automatically runs the following on every push and pull request:
+- ESLint checks
+- TypeScript type checking
+- Unit tests
+- Production build validation
+
+The workflow tests against Node.js versions 18.x and 20.x to ensure compatibility.
